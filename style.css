@@ -1,218 +1,451 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Rewear - Old Jewellery, New Stories</title>
+:root {
+    --brown: #493027;
+    --gold: #bd9555;
+    --cream: #faf6ef;
+    --text: #382820;
+    --white: #ffffff;
+}
 
-    <link rel="stylesheet" href="style.css">
-    <script src="script.js" defer></script>
-</head>
-<body>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
 
-    <header>
-        <nav class="navbar">
+html {
+    scroll-behavior: smooth;
+}
 
-            <a href="#home" class="logo">
-                <img src="C:\Users\PRIYA\Desktop\RE WEAR\rewear-logo.png"
-                alt="Rewear Logo">
-                REWEAR<span></span></a>
+body {
+    background-color: var(--cream);
+    color: var(--text);
+    font-family: Georgia, serif;
+}
 
+/* NAVIGATION BAR */
 
-            <ul class="nav-links">
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">About Us</a></li>
-                <li><a href="#collection">Collection</a></li>
-                <li><a href="#pricing">Prices</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
+header {
+    background-color: var(--brown);
+    padding: 18px 5%;
+}
 
-            <div class="nav-right">
-                <span>Cart: <span id="cart-count">0</span></span>
-                <button id="themeBtn">Dark Mode</button>
-            </div>
+.navbar {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
 
-        </nav>
-    </header>
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: white;
+    text-decoration: none;
+    font-size: 24px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
 
-    <main>
+.logo img {
+    width: 75px;
+    height: 75px;
+    border-radius: 100%;
+    object-fit: cover;
+    border: 2px solid #bd9555;
+}
 
-        <section class="hero" id="home">
+.logo span {
+    color: #bd9555;
+}
 
-            <div class="hero-text">
-                <p class="small-heading">OLD JEWELLERY, NEW STORIES</p>
+.nav-links {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 25px;
+    list-style: none;
+}
 
-                <h1>Give Your Jewellery a Beautiful <span>Second Life.</span></h1>
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 25px;
+    font-weight: bold;
+}
 
-                <p id="greeting"></p>
+.nav-links a:hover {
+    color: var(--gold);
+}
 
-                <p class="hero-description">
-                    We redesign your old jewellery into beautiful,
-                    modern pieces that you will love to wear again.
-                </p>
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    color: white;
+    white-space: nowrap;
+}
 
-                <a href="#collection" class="main-btn">
-                    Explore Collection
-                </a>
-            </div>
+#themeBtn {
+    background-color: var(--gold);
+    color: var(--brown);
+    padding: 15px 23px;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+}
 
-            <div class="hero-image">
-                <img src="C:\Users\PRIYA\Desktop\RE WEAR\rewear.jpeg"alt="Rewear jewellery">
-            </div>
+/* HERO SECTION */
+.hero-image {
+    flex: 1.3;
+    width: 100%;
+}
 
-        </section>
+.hero-image img {
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    padding: 70px 8%;
+}
 
-        <section class="about section" id="about">
+.hero-text {
+    flex: 1;
+}
 
-            <p class="small-heading">ABOUT REWEAR</p>
-            <h2>Every Piece Has a Story</h2>
+.small-heading {
+    color: #a47b3e;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
 
-            <p class="about-text">
-                At Rewear, we believe old jewellery deserves a new beginning.
-                We give your unused jewellery a fresh and beautiful design.
-                Our aim is to make jewellery reuse simple, creative and meaningful.
-            </p>
+.hero h1 {
+    color: var(--brown);
+    font-size: 43px;
+    line-height: 1.3;
+}
 
-            <div class="about-details">
+.hero h1 span {
+    color: var(--gold);
+}
 
-                <div>
-                    <h3>Why Choose Rewear?</h3>
-                    <ul>
-                        <li>Reuse your old jewellery</li>
-                        <li>Unique and creative designs</li>
-                        <li>Affordable collections</li>
-                        <li>Sustainable fashion</li>
-                    </ul>
-                </div>
+.hero-description {
+    margin: 20px 0 25px;
+    line-height: 1.8;
+}
 
-                <div>
-                    <h3>How It Works</h3>
-                    <ol>
-                        <li>Bring your old jewellery.</li>
-                        <li>Choose your favourite design.</li>
-                        <li>Get your redesigned jewellery.</li>
-                    </ol>
-                </div>
+.hero-image {
+    flex: 1;
+}
 
-            </div>
-        </section>
+.hero-image img {
+    width: 100%;
+    height: 370px;
+    object-fit: cover;
+    border-radius: 5px;
+}
 
-        <section class="collection section" id="collection">
+.main-btn {
+    display: inline-block;
+    background-color: var(--brown);
+    color: white;
+    padding: 12px 24px;
+    text-decoration: none;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+}
 
-            <p class="small-heading">OUR DESIGNS</p>
-            <h2>Our Jewellery Collection</h2>
+.main-btn:hover {
+    background-color: var(--gold);
+    color: var(--brown);
+}
 
-            <p class="section-description">
-                Discover something beautiful in every piece.
-            </p>
+/* COMMON SECTIONS */
 
-            <div class="product-grid" id="product-container"></div>
+.section {
+    padding: 65px 8%;
+    text-align: center;
+}
 
-            <p id="cart-message"></p>
+.section h2 {
+    color: var(--brown);
+    font-size: 32px;
+    margin-bottom: 20px;
+}
 
-        </section>
+/* ABOUT SECTION */
 
-        <section class="pricing section" id="pricing">
+.about {
+    background-color: #eee4d6;
+}
 
-            <p class="small-heading">OUR PRICE LIST</p>
-            <h2>Simple & Affordable</h2>
+.about-text {
+    max-width: 750px;
+    margin: auto;
+    line-height: 1.8;
+}
 
-            <table>
-                <caption>Rewear Jewellery Collection Prices</caption>
+.about-details {
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+    text-align: left;
+    margin-top: 35px;
+}
 
-                <thead>
-                    <tr>
-                        <th>Product</th>
-                        <th>Category</th>
-                        <th>Price</th>
-                    </tr>
-                </thead>
+.about-details h3 {
+    color: var(--brown);
+    margin-bottom: 12px;
+}
 
-                <tbody>
-                    <tr>
-                        <td>Golden Earrings</td>
-                        <td>Earrings</td>
-                        <td>₹299</td>
-                    </tr>
+.about-details li {
+    margin: 9px 0;
+}
 
-                    <tr>
-                        <td>Pearl Necklace</td>
-                        <td>Necklace</td>
-                        <td>₹599</td>
-                    </tr>
+/* COLLECTION */
 
-                    <tr>
-                        <td>Classic Bracelet</td>
-                        <td>Bracelet</td>
-                        <td>₹399</td>
-                    </tr>
+.section-description {
+    margin-bottom: 25px;
+}
 
-                    <tr>
-                        <td>Traditional Jhumkas</td>
-                        <td>Earrings</td>
-                        <td>₹499</td>
-                    </tr>
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 30px;
+}
 
-                    <tr>
-                        <td>Charm Necklace</td>
-                        <td>Necklace</td>
-                        <td>₹699</td>
-                    </tr>
+.product-card {
+    background-color: var(--white);
+    padding: 15px;
+    border-radius: 5px;
+    text-align: left;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.10);
+    transition: 0.3s;
+}
 
-                    <tr>
-                        <td>Silver Bracelet</td>
-                        <td>Bracelet</td>
-                        <td>₹349</td>
-                    </tr>
-                </tbody>
-            </table>
+.product-card:hover {
+    transform: translateY(-6px);
+}
 
-        </section>
+.product-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 4px;
+}
 
-        <section class="contact section" id="contact">
+.product-card h3 {
+    color: var(--brown);
+    margin-top: 12px;
+}
 
-            <p class="small-heading">GET IN TOUCH</p>
-            <h2>Contact Rewear</h2>
+.product-card p {
+    margin-top: 7px;
+}
 
-            <p>Have old jewellery? Let's give it a new look.</p>
+.product-card .price {
+    color: #a47b3e;
+    font-weight: bold;
+}
 
-            <form id="contactForm" action="mailto:rewear@example.com"
-                  method="post" enctype="text/plain">
+.add-btn {
+    background-color: var(--brown);
+    color: white;
+    padding: 10px 17px;
+    margin-top: 12px;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+}
 
-                <label for="name">Your Name</label>
-                <input type="text" id="name" name="Name"
-                       placeholder="Enter your name">
+.add-btn:hover {
+    background-color: var(--gold);
+    color: var(--brown);
+}
 
-                <label for="email">Email Address</label>
-                <input type="email" id="email" name="Email"
-                       placeholder="Enter your email">
+#cart-message {
+    margin-top: 20px;
+}
 
-                <label for="message">Your Message</label>
-                <textarea id="message" name="Message"
-                          placeholder="Write your message"></textarea>
+/* PRICING TABLE */
 
-                <button type="submit" class="main-btn">Send Message</button>
+.pricing {
+    background-color: #eee4d6;
+}
 
-            </form>
+table {
+    width: 100%;
+    max-width: 750px;
+    margin: 25px auto;
+    border-collapse: collapse;
+    background-color: white;
+}
 
-            <div class="social-links">
-                <a class="external-link" href="https://www.instagram.com/"
-                   target="_blank">Instagram</a>
+caption {
+    padding: 12px;
+    font-weight: bold;
+}
 
-                <a class="external-link" href="https://www.facebook.com/"
-                   target="_blank">Facebook</a>
+th, td {
+    border: 1px solid #d6c5ae;
+    padding: 14px;
+}
 
-                <a href="mailto:rewear@example.com">Email Us</a>
-            </div>
+th {
+    background-color: var(--brown);
+    color: white;
+}
 
-        </section>
+/* CONTACT SECTION */
 
-    </main>
+.contact form {
+    max-width: 550px;
+    margin: 25px auto;
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+}
 
-    <footer>
-        <p>© <span id="year"></span> Rewear. Old Jewellery, New Stories.</p>
-        <button id="backToTop">Back to Top ↑</button>
-    </footer>
+.contact label {
+    margin: 12px 0 5px;
+}
 
-</body>
-</html>
+.contact input,
+.contact textarea {
+    padding: 12px;
+    border: 1px solid #c9b9a4;
+    border-radius: 4px;
+    font-size: 15px;
+}
+
+.contact textarea {
+    height: 120px;
+}
+
+.contact form button {
+    margin-top: 18px;
+}
+
+.social-links {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 25px;
+}
+
+.social-links a {
+    color: var(--brown);
+}
+
+/* FOOTER */
+
+footer {
+    background-color: var(--brown);
+    color: white;
+    padding: 22px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#backToTop {
+    background-color: var(--gold);
+    color: var(--brown);
+    padding: 10px 15px;
+    border: none;
+    cursor: pointer;
+}
+
+/* DARK MODE */
+
+body.dark {
+    --cream: #211c19;
+    --text: #f4e9da;
+    --white: #352b25;
+    --brown: #17120f;
+    --gold: #d5ad6c;
+}
+
+body.dark .hero h1,
+body.dark .section h2,
+body.dark .about-details h3,
+body.dark .product-card h3 {
+    color: #e6c58d;
+}
+
+body.dark .about,
+body.dark .pricing {
+    background-color: #302722;
+}
+
+body.dark .social-links a {
+    color: #e6c58d;
+}
+
+/* MOBILE VIEW */
+
+@media screen and (max-width: 900px) {
+    .navbar {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+}
+
+@media screen and (max-width: 600px) {
+    .hero {
+        flex-direction: column;
+        padding: 40px 6%;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .hero-image img {
+        height: 280px;
+    }
+
+    .section {
+        padding: 45px 6%;
+    }
+
+    .about-details {
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .product-grid {
+        grid-template-columns: 1fr;
+    }
+
+    table {
+        font-size: 13px;
+    }
+
+    th, td {
+        padding: 8px 4px;
+    }
+
+    footer {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+}
