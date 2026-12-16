@@ -3,78 +3,55 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Rewear - Old Jewellery, New Stories</title>
-
+    <meta name="description" content="REWEAR redesigns your old jewellery into beautiful, modern pieces. Old jewellery, new stories.">
+    <title>REWEAR | Old Jewellery, New Stories</title>
+    <link rel="icon" type="rewear-logo.png">
     <link rel="stylesheet" href="style.css">
-    <script src="script.js" ></script>
+    <script src="script.js" defer></script>
 </head>
 <body>
-
     <header>
-        <nav class="navbar">
-
+        <nav class="navbar" aria-label="Main navigation">
             <a href="#home" class="logo">
-                <img src="C:\Users\PRIYA\Desktop\RE WEAR\rewear-logo.png"
-                alt="Rewear Logo">
-                REWEAR<span></span></a>
-
-
+                <img src="rewear-logo.png" alt="REWEAR jewellery logo">
+                <span>REWEAR</span>
+            </a>
             <ul class="nav-links">
                 <li><a href="#home">Home</a></li>
                 <li><a href="#about">About Us</a></li>
                 <li><a href="#collection">Collection</a></li>
                 <li><a href="#pricing">Prices</a></li>
+                <li><a href="#find-us">Find Us</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
-
             <div class="nav-right">
-                <span>Cart: <span id="cart-count">0</span></span>
-                <button id="themeBtn">Dark Mode</button>
-            </div>
+                <span class="cart-label">Cart (<span id="cart-count">0</span>)</span>
+                <button id="themeBtn" type="button" aria-label="Switch colour theme">Dark Mode</button>
+                
 
+            
         </nav>
     </header>
 
     <main>
-
         <section class="hero" id="home">
-
             <div class="hero-text">
                 <p class="small-heading">OLD JEWELLERY, NEW STORIES</p>
-
                 <h1>Give Your Jewellery a Beautiful <span>Second Life.</span></h1>
-
-                <p id="greeting"></p>
-
-                <p class="hero-description">
-                    We redesign your old jewellery into beautiful,
-                    modern pieces that you will love to wear again.
-                </p>
-
-                <a href="#collection" class="main-btn">
-                    Explore Collection
-                </a>
+                <p id="greeting" class="greeting" aria-live="polite"></p>
+                <p class="hero-description">We redesign your old jewellery into beautiful, modern pieces that you will love to wear again.</p>
+                <a href="#collection" class="main-btn">Explore Collection</a>
             </div>
-
             <div class="hero-image">
-                <img src="C:\Users\PRIYA\Desktop\RE WEAR\rewear.jpeg"alt="Rewear jewellery">
+                <img src="rewear.jpeg" alt="Illustration of elegant gold jewellery arranged together">
             </div>
-
         </section>
 
         <section class="about section" id="about">
-
             <p class="small-heading">ABOUT REWEAR</p>
             <h2>Every Piece Has a Story</h2>
-
-            <p class="about-text">
-                At Rewear, we believe old jewellery deserves a new beginning.
-                We give your unused jewellery a fresh and beautiful design.
-                Our aim is to make jewellery reuse simple, creative and meaningful.
-            </p>
-
+            <p class="about-text">At Rewear, we believe old jewellery deserves a new beginning. We give your unused jewellery a fresh and beautiful design. Our aim is to make jewellery reuse simple, creative and meaningful.</p>
             <div class="about-details">
-
                 <div>
                     <h3>Why Choose Rewear?</h3>
                     <ul>
@@ -84,7 +61,6 @@
                         <li>Sustainable fashion</li>
                     </ul>
                 </div>
-
                 <div>
                     <h3>How It Works</h3>
                     <ol>
@@ -93,126 +69,79 @@
                         <li>Get your redesigned jewellery.</li>
                     </ol>
                 </div>
-
             </div>
         </section>
 
         <section class="collection section" id="collection">
-
             <p class="small-heading">OUR DESIGNS</p>
             <h2>Our Jewellery Collection</h2>
-
-            <p class="section-description">
-                Discover something beautiful in every piece.
-            </p>
-
-            <div class="product-grid" id="product-container"></div>
-
-            <p id="cart-message"></p>
-
+            <p class="section-description">Discover something beautiful in every piece.</p>
+            <div class="product-grid" id="product-container" aria-live="polite"></div>
+            <p id="cart-message" class="status-message" aria-live="polite"></p>
         </section>
 
         <section class="pricing section" id="pricing">
-
             <p class="small-heading">OUR PRICE LIST</p>
-            <h2>Simple & Affordable</h2>
-
+            <h2>Simple &amp; Affordable</h2>
             <table>
-                <caption>Rewear Jewellery Collection Prices</caption>
-
+                <caption>REWEAR Jewellery Collection Prices</caption>
                 <thead>
-                    <tr>
-                        <th>Product</th>
-                        <th>Category</th>
-                        <th>Price</th>
-                    </tr>
+                    <tr><th scope="col">Product</th><th scope="col">Category</th><th scope="col">Price</th></tr>
                 </thead>
-
                 <tbody>
-                    <tr>
-                        <td>Golden Earrings</td>
-                        <td>Earrings</td>
-                        <td>₹299</td>
-                    </tr>
-
-                    <tr>
-                        <td>Pearl Necklace</td>
-                        <td>Necklace</td>
-                        <td>₹599</td>
-                    </tr>
-
-                    <tr>
-                        <td>Classic Bracelet</td>
-                        <td>Bracelet</td>
-                        <td>₹399</td>
-                    </tr>
-
-                    <tr>
-                        <td>Traditional Jhumkas</td>
-                        <td>Earrings</td>
-                        <td>₹499</td>
-                    </tr>
-
-                    <tr>
-                        <td>Charm Necklace</td>
-                        <td>Necklace</td>
-                        <td>₹699</td>
-                    </tr>
-
-                    <tr>
-                        <td>Silver Bracelet</td>
-                        <td>Bracelet</td>
-                        <td>₹349</td>
-                    </tr>
+                    <tr><td>Golden Earrings</td><td>Earrings</td><td>₹299</td></tr>
+                    <tr><td>Pearl Necklace</td><td>Necklace</td><td>₹599</td></tr>
+                    <tr><td>Classic Bracelet</td><td>Bracelet</td><td>₹399</td></tr>
+                    <tr><td>Traditional Jhumkas</td><td>Earrings</td><td>₹499</td></tr>
+                    <tr><td>Charm Necklace</td><td>Necklace</td><td>₹699</td></tr>
+                    <tr><td>Silver Bracelet</td><td>Bracelet</td><td>₹349</td></tr>
                 </tbody>
             </table>
+        </section>
 
+        <section class="find-us section" id="find-us">
+            <p class="small-heading">VISIT OR CONNECT</p>
+            <h2>Find Us</h2>
+            <p class="section-description">Explore our location and get in touch to discuss your jewellery redesign.</p>
+            <div class="map-frame">
+                <iframe
+                    title="Map showing Vijayawada, Andhra Pradesh"
+                    src="https://www.openstreetmap.org/export/embed.html?bbox=80.58%2C16.48%2C80.70%2C16.56&amp;layer=mapnik"
+                    loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+            <p class="map-note">Map reference: Vijayawada, Andhra Pradesh. Contact us before visiting.</p>
         </section>
 
         <section class="contact section" id="contact">
-
             <p class="small-heading">GET IN TOUCH</p>
             <h2>Contact Rewear</h2>
-
             <p>Have old jewellery? Let's give it a new look.</p>
-
-            <form id="contactForm" action="mailto:rewear@example.com"
-                  method="post" enctype="text/plain">
-
+            <form id="contactForm" action="mailto:rewear@example.com" method="post" enctype="text/plain" novalidate>
                 <label for="name">Your Name</label>
-                <input type="text" id="name" name="Name"
-                       placeholder="Enter your name">
-
+                <input type="text" id="name" name="Name" placeholder="Enter your name" required>
                 <label for="email">Email Address</label>
-                <input type="email" id="email" name="Email"
-                       placeholder="Enter your email">
-
+                <input type="email" id="email" name="Email" placeholder="Enter your email" required>
                 <label for="message">Your Message</label>
-                <textarea id="message" name="Message"
-                          placeholder="Write your message"></textarea>
-
+                <textarea id="message" name="Message" placeholder="Write your message" required></textarea>
+                <p id="form-message" class="status-message" role="status" aria-live="polite"></p>
                 <button type="submit" class="main-btn">Send Message</button>
-
             </form>
-
             <div class="social-links">
-                <a class="external-link" href="https://www.instagram.com/"
-                   target="_blank">Instagram</a>
-
-                <a class="external-link" href="https://www.facebook.com/"
-                   target="_blank">Facebook</a>
-
+                <a class="external-link" href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram</a>
+                <a class="external-link" href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">Facebook</a>
                 <a href="mailto:rewear@example.com">Email Us</a>
             </div>
-
         </section>
-
     </main>
 
     <footer>
-        <p>© <span id="year"></span> Rewear. Old Jewellery, New Stories.</p>
-        <button id="backToTop">Back to Top ↑</button>
+        <div>
+            <p>© <span id="year"></span> REWEAR. Old Jewellery, New Stories.</p>
+            <p class="footer-line">Giving treasured jewellery a beautiful second life.</p>
+        </div>
+        <a href="#home" id="backToTop" class="back-to-top" aria-label="Back to top">Back to Top ↑</a>
     </footer>
-
 </body>
 </html>
